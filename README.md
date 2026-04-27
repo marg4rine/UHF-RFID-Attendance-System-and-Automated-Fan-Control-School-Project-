@@ -1,0 +1,2 @@
+# UHF-RFID-Attendance-System-and-Automated-Fan-Control-School-Project-
+UHF RFID Attendance System and Automated Fan Control is a school project that records student attendance using RFID cards scanned into a database. It also automates a fan based on room occupancy, turning it on or off to improve comfort and save energy. The system combines hardware and software for efficient classroom management.
